@@ -1,0 +1,66 @@
+---
+title: Privacy Policy
+---
+
+# Privacy Policy / Политика конфиденциальности
+
+**App:** iPhoneCam (working name) · **Last updated:** 3 December 2026
+**Contact:** o.kulyk.dev@gmail.com
+
+## English
+
+**Short version: the app does not collect, store on a server, sell or share any of your data. There are no accounts, no analytics, no ads and no trackers.**
+
+**What the app uses and why**
+- **Camera and microphone** — to capture video and sound and send them to the computer you choose (for example OBS Studio). Capture starts only while the app is open and in use.
+- **Local network** — to let your computer, a network video recorder (RTSP/ONVIF) or a web browser on the same Wi‑Fi/USB network connect to the phone. The app listens on ports 9000/9002 (video), 9001 (control panel), and optionally 554 and 80 (RTSP and ONVIF for recorders).
+- **Bonjour** — the phone announces itself on the local network so your computer can find it.
+
+**Where your data goes**
+Video and audio go directly from your iPhone to the device you connect to, over your own local network. They never pass through our servers; we do not have servers for this app. The app does not record video or sound to the phone's storage.
+
+**What is stored on the phone**
+Settings (resolution, bitrate, camera names, etc.) are saved in the app's local storage. Passwords you enter (for OBS or for the recorder mode) are saved in the iPhone Keychain. Deleting the app removes them.
+
+**Security notice**
+The stream and the control panel are available to devices on the same network. Use a trusted network. The control panel and the video port can be protected as described in the app's settings. [update this paragraph when password protection ships]
+
+**Children**
+The app is not directed at children and collects no personal data from anyone.
+
+**Third parties**
+No third-party SDKs, analytics or advertising are included.
+
+**Changes**
+If this policy changes, the date above changes and the new text is published at the same address.
+
+**Contact:** o.kulyk.dev@gmail.com
+
+## Русский
+
+**Коротко: приложение не собирает, не отправляет на сервер, не продаёт и не передаёт ваши данные. Нет аккаунтов, аналитики, рекламы и трекеров.**
+
+**Что использует приложение и зачем**
+- **Камера и микрофон** — чтобы снимать видео и звук и отправлять их на выбранный вами компьютер (например, OBS Studio). Съёмка идёт, только пока приложение открыто и используется.
+- **Локальная сеть** — чтобы компьютер, видеорегистратор (RTSP/ONVIF) или браузер в той же Wi‑Fi/USB-сети могли подключиться к телефону. Порты: 9000/9002 (видео), 9001 (панель управления), по желанию 554 и 80 (RTSP и ONVIF для регистраторов).
+- **Bonjour** — телефон объявляет себя в локальной сети, чтобы компьютер мог его найти.
+
+**Куда идут данные**
+Видео и звук идут напрямую с iPhone на устройство, к которому вы подключились, по вашей локальной сети. Через наши серверы они не проходят — у приложения нет серверов. Приложение не записывает видео и звук в память телефона.
+
+**Что хранится на телефоне**
+Настройки (разрешение, битрейт, имена камер и т. д.) — в локальной памяти приложения. Пароли (OBS, режим регистратора) — в связке ключей iPhone. При удалении приложения всё стирается.
+
+**Безопасность**
+Поток и панель управления доступны устройствам в той же сети. Используйте доверенную сеть. Панель и видеопорт можно защитить, как описано в настройках приложения. [обновить, когда выйдет защита паролем]
+
+**Дети**
+Приложение не предназначено для детей и не собирает персональные данные.
+
+**Третьи стороны**
+Сторонних SDK, аналитики и рекламы в приложении нет.
+
+**Изменения**
+При изменении политики меняется дата выше, новый текст публикуется по тому же адресу.
+
+**Контакты:** o.kulyk.dev@gmail.com
