@@ -2,7 +2,7 @@
 title: Support
 ---
 
-# iPhoneCam — Support / Поддержка
+# StreamWatch Cam — Support / Поддержка
 
 Contact / Почта: o.kulyk.dev@gmail.com
 
@@ -14,7 +14,7 @@ Contact / Почта: o.kulyk.dev@gmail.com
 5. Optional: control panel in a browser at `http://IP:9001/` (zoom, exposure, white balance, bitrate…).
 
 ## FAQ
-- **Black picture in OBS / no connection** — check same network; Wi‑Fi "client isolation" on the router must be off; accept the Local Network prompt (Settings → iPhoneCam → Local Network).
+- **Black picture in OBS / no connection** — check same network; Wi‑Fi "client isolation" on the router must be off; accept the Local Network prompt (Settings → StreamWatch Cam → Local Network).
 - **Picture freezes after the phone sleeps** — keep the phone on power with the screen on; the app dims the screen itself ("moon" button). In OBS Media Source tick *Restart playback when source becomes active*.
 - **Delay** — set low-latency FFmpeg options in OBS; lower resolution or bitrate on weak Wi‑Fi.
 - **Sound out of sync** — adjust *Sync Offset* in OBS Advanced Audio Properties.
@@ -27,7 +27,7 @@ Contact / Почта: o.kulyk.dev@gmail.com
 5. По желанию: панель управления в браузере `http://IP:9001/`.
 
 ## Частые вопросы
-- **Чёрный экран в OBS** — проверьте одну сеть; на роутере выключите «изоляцию клиентов»; разрешите «Локальную сеть» (Настройки → iPhoneCam).
+- **Чёрный экран в OBS** — проверьте одну сеть; на роутере выключите «изоляцию клиентов»; разрешите «Локальную сеть» (Настройки → StreamWatch Cam).
 - **Картинка зависает после сна** — телефон на зарядке с включённым приложением; в OBS включите «Перезапускать воспроизведение при активации источника».
 - **Задержка** — уменьшите разрешение/битрейт; в OBS задайте низкую задержку FFmpeg.
 - **Звук не совпадает** — «Смещение синхронизации» в расширенных свойствах звука OBS.

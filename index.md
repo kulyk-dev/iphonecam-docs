@@ -1,7 +1,7 @@
 ---
-title: iPhoneCam
+title: StreamWatch Cam
 ---
-# iPhoneCam
+# StreamWatch Cam
 
 Turn your iPhone into a wireless camera and microphone for OBS Studio.
 Превратите iPhone в беспроводную камеру и микрофон для OBS Studio.

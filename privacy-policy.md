@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy / Политика конфиденциальности
 
-**App:** iPhoneCam (working name) · **Last updated:** 3 December 2026
+**App:** StreamWatch Cam · **Last updated:** 19 December 2026
 **Contact:** o.kulyk.dev@gmail.com
 
 ## English
